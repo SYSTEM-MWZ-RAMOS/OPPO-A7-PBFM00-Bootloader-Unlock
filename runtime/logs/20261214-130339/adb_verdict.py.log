@@ -1,0 +1,16 @@
+�ȴ��豸�����ϵ粢�� adb �ϵ������ 20 �룩����
+{
+  "adb": "D:\\Program Files (x86)\\WearOS_Toolbox\\adb.exe",
+  "expect": "",
+  "wait_seconds": 20,
+  "booted": false,
+  "serial": null,
+  "waited_seconds": 21.2,
+  "flash_locked": null,
+  "verifiedbootstate": null,
+  "boot_mode": null,
+  "uptime_seconds": null,
+  "appeared_after_seconds": null,
+  "verdict": "NO_BOOT",
+  "hint": "�۲ⴰ���� adb һֱû�ϵ��豸������ payload �������������ѭ���������������ý׶δ����Ѿ���ִ�С�������Դ 10-15 ��ǿ�������󸴲顣"
+}

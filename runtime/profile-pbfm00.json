@@ -1,0 +1,47 @@
+{
+  "model": "PBFM00",
+  "display_name": "OPPO PBFM00 (SDM450 / oppo450)",
+  "action_root": "actions/pbfm00",
+  "firmware_manifest": "firmware-pbfm00-required.json",
+  "firehose_loader": "bin/R15_NEO.elf",
+  "firehose_loader_sha256": "571351495ede00053cbb3669b31f65037e3440479190a621008999675c847ff9",
+  "firehose_loader_size": 1048576,
+  "firehose_loader_provenance": {
+    "origin": "emmc_prog_firehose_oppo_sdm450_noauth.mbn (= D:/PBFM00/firehose_450.mbn, 同一文件)",
+    "device_id": "OPPO 18301 (SDM450 / PBFM00)",
+    "signed_by": "General OPPO 18301 Attestation CA / OPPO 18301 Root CA",
+    "padding_note": "有效内容止于 0x6BD08（LOAD 段末字节），0x6BD08-0x100000 为 0 填充，Sahara 发送不受影响",
+    "code_identical_to_reference": true,
+    "code_diff_note": "与参考 R15_NEO.elf（410KB，签名 OPPO 18351/PBBM30）逐字节比较：全部差异集中在文件 0x1168-0x1E5A 的 MBN hash 表与证书链区，代码与数据段完全一致"
+  },
+  "stage_address": "0x82000000",
+  "launch_slot_address": "0x08002ccc",
+  "preflight_strict": true,
+  "preflight": [
+    {
+      "name": "loader_slot",
+      "address": "0x08002ccc",
+      "expected": "0x0803d9d7",
+      "role": "programmer 加载槽指针；launch 前被覆盖为 copier 地址"
+    },
+    {
+      "name": "loader_trampoline",
+      "address": "0x2045fc",
+      "expected": "0x0807f172",
+      "role": "PBL/SBL 跳板指针"
+    },
+    {
+      "name": "pbl_bootinfo",
+      "address": "0x08003100",
+      "expected": "0x00010000",
+      "role": "PBL bootinfo 标志"
+    }
+  ],
+  "provenance": {
+    "derived_from": "OPPO-A5-PBBM30-Bootloader-Unlock-main (PBBM30 A.29)",
+    "payload_model": "PBFM00 A.28",
+    "loader_swap": "2026-12-13 12:07 换装 PBFM00(OPPO 18301) 原生 noauth programmer；原参考 PBBM30(OPPO 18351) 版本在 PBL hash/签名校验处被拒，表现为 Sahara 读包 0 字节后设备复位",
+    "preflight_note": "三锚点属 Firehose programmer(R15_NEO.elf) 的加载态属性，与机型无关；换装后代码段与参考逐字节一致，故期望值不变，但仍须真机 peek 实测确认",
+    "medium_type_value": 5
+  }
+}

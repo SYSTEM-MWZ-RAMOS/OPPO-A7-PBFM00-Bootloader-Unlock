@@ -1,0 +1,9 @@
+
+HOST: <?xml version="1.0"?><data><nop /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" /></data>
+HOST: <?xml version="1.0"?><data><peek address64="0x08002ccc" SizeInBytes="4" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="logbuf@0x08079448 fh@0x080762B0" /></data><?xml version="1.0" encoding="UTF-8" ?><data><log value="Using address 08002ccc" /></data><?xml version="1.0" encoding="UTF-8" ?><data><log value="0xD7 0xD9 0x03 0x08 " /></data><?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" /></data>
+HOST: <?xml version="1.0"?><data><peek address64="0x002045fc" SizeInBytes="4" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Using address 002045fc" /></data><?xml version="1.0" encoding="UTF-8" ?><data><log value="0x72 0xF1 0x07 0x08 " /></data><?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" /></data>
+HOST: <?xml version="1.0"?><data><peek address64="0x08003100" SizeInBytes="4" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Using address 08003100" /></data><?xml version="1.0" encoding="UTF-8" ?><data><log value="0x00 0x00 0x01 0x00 " /></data><?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" /></data>

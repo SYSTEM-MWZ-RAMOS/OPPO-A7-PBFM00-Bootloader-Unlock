@@ -1,0 +1,44 @@
+{
+  "model": "PBFM00",
+  "device": "COM10",
+  "writes": false,
+  "anchors": [
+    {
+      "name": "loader_slot",
+      "address": "0x08002ccc",
+      "expected": "0x0803d9d7",
+      "observed": "0x0803d9d7",
+      "match": true,
+      "readable": true,
+      "role": "programmer ���ز�ָ�룻launch ǰ������Ϊ copier ��ַ",
+      "error": null
+    },
+    {
+      "name": "loader_trampoline",
+      "address": "0x002045fc",
+      "expected": "0x0807f172",
+      "observed": "0x0807f172",
+      "match": true,
+      "readable": true,
+      "role": "PBL/SBL ����ָ��",
+      "error": null
+    },
+    {
+      "name": "pbl_bootinfo",
+      "address": "0x08003100",
+      "expected": "0x00010000",
+      "observed": "0x00010000",
+      "match": true,
+      "readable": true,
+      "role": "PBL bootinfo ��־",
+      "error": null
+    }
+  ],
+  "summary": {
+    "all_match": true,
+    "all_readable": true,
+    "mismatches": [],
+    "unreadable": []
+  },
+  "seconds": 0.15
+}

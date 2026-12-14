@@ -1,0 +1,11 @@
+{
+  "address": "0x82000000",
+  "length": 524288,
+  "sha256": "256139fe68b5e525aa2469941c5cc63963dc11da437da874b6847ebbbb19a5f4",
+  "partition_access": false,
+  "executed": false,
+  "uploaded": 524288,
+  "upload_completed": true,
+  "batch": 32,
+  "seconds": 21.09
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "label": "sbl1",
+    "bytes": 524288,
+    "sha256": "8a02ce41f931c40fb1c8777c6000e487641c2a850c84a19fc91a11c03cead6cb"
+  },
+  {
+    "label": "aboot",
+    "bytes": 1048576,
+    "sha256": "8f860beab8fef1de6c64b20f18d6ce25a17baaafb79d7d2d08c47d2141004377"
+  },
+  {
+    "label": "rpm",
+    "bytes": 524288,
+    "sha256": "5b9fb584553b5a7fc6cffd4e3ce32d320250b19bc0d374749aa89288a39bd0f4"
+  },
+  {
+    "label": "tz",
+    "bytes": 2097152,
+    "sha256": "6a49fb6e10e4dd58f0995301d7cd41eb1c89a346d9f7cad310be27460e456b96"
+  },
+  {
+    "label": "devcfg",
+    "bytes": 262144,
+    "sha256": "42b375de7b65b2297586f78a7d42c971dd4e0fad3fbe79adcec172d26bd595a1"
+  },
+  {
+    "label": "keymaster",
+    "bytes": 1048576,
+    "sha256": "21f354e4f8e9cc6adae4e8d8bb9230c1f212d7f51dd486d566b3bf6d08bad06f"
+  },
+  {
+    "label": "cmnlib",
+    "bytes": 1048576,
+    "sha256": "222b30eb3a4d52ae14fe70ab8c65487cf76ea22a4564934d1bc84a95115791ae"
+  },
+  {
+    "label": "cmnlib64",
+    "bytes": 1048576,
+    "sha256": "4f44ad342e269936a5ae63e95f9fb00d9722d4909cf75458a8f1ca13b648df28"
+  }
+]

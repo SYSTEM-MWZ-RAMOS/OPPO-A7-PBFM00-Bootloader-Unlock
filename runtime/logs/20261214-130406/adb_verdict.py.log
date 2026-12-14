@@ -1,0 +1,16 @@
+�ȴ��豸�����ϵ粢�� adb �ϵ������ 20 �룩����
+{
+  "adb": "D:\\Program Files (x86)\\WearOS_Toolbox\\adb.exe",
+  "expect": "",
+  "wait_seconds": 20,
+  "booted": true,
+  "serial": "258c35f9",
+  "waited_seconds": 0.0,
+  "flash_locked": "0",
+  "verifiedbootstate": "orange",
+  "boot_mode": "reboot",
+  "uptime_seconds": 242.52,
+  "appeared_after_seconds": 0.0,
+  "verdict": "BOOTED_UNLOCKED",
+  "hint": "�ѽ�����aboot ������ devinfo is_unlocked=1��verifiedbootstate ӦΪ orange��"
+}

@@ -1,0 +1,15 @@
+{
+  "adb": "D:\\Program Files (x86)\\WearOS_Toolbox\\adb.exe",
+  "expect": "",
+  "wait_seconds": 20,
+  "booted": false,
+  "serial": null,
+  "waited_seconds": 21.2,
+  "flash_locked": null,
+  "verifiedbootstate": null,
+  "boot_mode": null,
+  "uptime_seconds": null,
+  "appeared_after_seconds": null,
+  "verdict": "NO_BOOT",
+  "hint": "观测窗口内 adb 一直没认到设备：本次 payload 大概率命中了死循环（黑屏），即该阶段代码已经被执行。长按电源 10-15 秒强制重启后复查。"
+}

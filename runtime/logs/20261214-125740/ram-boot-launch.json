@@ -1,0 +1,83 @@
+{
+  "launched": true,
+  "unlock_verified": false,
+  "partition_commands": false,
+  "userdata_read": false,
+  "copier_address": "0x0807f000",
+  "slot_address": "0x08002ccc",
+  "copier_sha256": "4c1c114ce78f33ffc6966d1d511d827b8152c066af427dd6a727d23913748dd3",
+  "staged_sha256": "ddab6b92788c0f2f599b8833c959b103a36d865629106bdcdeb8fb5bdafcc789",
+  "preflight": [
+    {
+      "name": "loader_slot",
+      "address": "0x08002ccc",
+      "expected": "0x0803d9d7",
+      "observed": "0x0803d9d7",
+      "match": true,
+      "readable": true,
+      "role": "programmer 加载槽指针；launch 前被覆盖为 copier 地址",
+      "error": null
+    },
+    {
+      "name": "loader_trampoline",
+      "address": "0x002045fc",
+      "expected": "0x0807f172",
+      "observed": "0x0807f172",
+      "match": true,
+      "readable": true,
+      "role": "PBL/SBL 跳板指针",
+      "error": null
+    },
+    {
+      "name": "pbl_bootinfo",
+      "address": "0x08003100",
+      "expected": "0x00010000",
+      "observed": "0x00010000",
+      "match": true,
+      "readable": true,
+      "role": "PBL bootinfo 标志",
+      "error": null
+    }
+  ],
+  "preflight_summary": {
+    "all_match": true,
+    "all_readable": true,
+    "mismatches": [],
+    "unreadable": []
+  },
+  "copier_poked": 1568,
+  "copier_landing": {
+    "address": "0x0807f000",
+    "expected": "0xe59f80d0",
+    "observed": "0xe59f80d0",
+    "match": true
+  },
+  "launch_timeline": [
+    {
+      "t": 0.0,
+      "event": "bytes",
+      "length": 1
+    },
+    {
+      "t": 0.0,
+      "event": "bytes",
+      "length": 89
+    },
+    {
+      "t": 0.0,
+      "event": "bytes",
+      "length": 1
+    },
+    {
+      "t": 0.0,
+      "event": "ACK"
+    },
+    {
+      "t": 0.222,
+      "event": "transport_error",
+      "detail": "GetOverlappedResult failed (PermissionError(13, '拒绝访问。', None, 5))"
+    }
+  ],
+  "launch_ack": true,
+  "usb_disconnect_observed": true
+}
