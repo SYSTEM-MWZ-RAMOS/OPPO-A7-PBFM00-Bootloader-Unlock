@@ -8,15 +8,34 @@ cd /d "%~dp0runtime"
 
 echo.
 echo ==============================================================
-echo   将做两件事：
-echo     1) 在 runtime 下建立独立 Python 环境，装好 pyserial
-echo     2) 打开高通 QDLoader 9008 驱动安装向导（需要管理员）
+echo   运行环境自检
 echo ==============================================================
 echo.
 
+rem 先检测独立 Python 环境是否真正可用；已就绪则跳过安装，避免重复安装依赖
+if not exist ".venv\Scripts\python.exe" goto needsetup
+".venv\Scripts\python.exe" -c "import sys, serial" >nul 2>&1
+if errorlevel 1 goto needsetup
+
+echo [OK] 运行环境已就绪（依赖已安装），跳过安装步骤。
+echo.
+goto done
+
+:needsetup
+echo [!] 运行环境缺失或已失效，需要安装依赖和驱动。
+echo     即将调用 Setup-Environment.ps1，请按提示完成。
+echo.
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0runtime\Setup-Environment.ps1"
 set RC=%ERRORLEVEL%
-echo.
-if not "%RC%"=="0" echo 安装未完成（退出码 %RC%），请查看上面的提示。
+if "%RC%"=="0" goto done
+echo 安装未完成，退出码 %RC%，请查看上面的提示。
 pause
 exit /b %RC%
+
+:done
+echo ==============================================================
+echo 手机开机连电脑后，双击「一键解锁.cmd」即可（脚本会自动重启进 9008）。
+echo ==============================================================
+echo.
+pause
+exit /b 0
